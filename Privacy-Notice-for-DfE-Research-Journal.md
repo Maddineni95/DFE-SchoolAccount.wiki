@@ -1,6 +1,6 @@
 # Privacy Notice for DfE Research Journal
 
-## Who we are  
+###  Who we are  
 
 This work is being carried out by user researchers at the Department for Education (DfE). We will be conducting research with people working in schools and trusts to understand more about roles and responsibilities of Schools business professionals, schools leaders and other staff members. As well as learning about their experiences of finding, accessing and using DfE information, guidance and services.  
 
@@ -8,7 +8,7 @@ The research will involve various types of methods including online interviews, 
 
 For the purpose of data protection legislation, the DfE is the data controller for the personal data processed as part of research.  
 
-How we will use your information  
+### How we will use your information  
 
 We will use your contact details to understand who is interested in taking part in the research and invite you to take part.  
 
@@ -24,43 +24,43 @@ The data you submit via DfE licenced tools is owned and controlled by DfE and wi
 
 IP addresses may be required to be turned on for the distribution method for surveys and other tools, therefore, DfE and the DfE licenced tool will have access to your IP address. This information will not be shared with any other party and is for study purposes only.  
 
-The nature of your personal data we will be using  
+### The nature of your personal data we will be using  
 
 The categories of your personal data that we will be using for this project are:  
 
-your full name,   
+* your full name,   
 
-your email address,   
+* your email address,   
 
-job title,   
+* job title,   
 
-school details (if applicable),   
+* school details (if applicable),   
 
-accessibility needs (if applicable)  
+* accessibility needs (if applicable)  
 
-Matching data from the research with other data   
+### Matching data from the research with other data   
 
 You may be given access to the Schools account private beta service to understand your experience of this. If you consent, we will use data from this service to understand your behaviour in comparison to the feedback you give us in research sessions.     
 
 We may also use data from the source Get information about schools to better understand the schools and Trusts in our research. We will use this data to help ensure we have a sample that is representative of all schools and Trusts, and where we do not, we will note any limitations.  
 
-Why our use of your personal data is lawful  
+### Why our use of your personal data is lawful  
 
 In order for our use of your personal data to be lawful, we need to meet one (or more) conditions in the data protection legislation. For the purpose of this project, the relevant condition is:  
 
-Article 6(1)(e) UK GDPR, to perform a public task as part of our function as a department  
+* Article 6(1)(e) UK GDPR, to perform a public task as part of our function as a department  
 
-Article 6(1)(a) that you have given your consent  
+* Article 6(1)(a) that you have given your consent  
 
-Who we will make your personal data available to  
+### Who we will make your personal data available to  
 
 Personal data will only be accessible by the immediate research team and only if you consent. Anonymised data will be shared with teams within DfE, organisations or contracted parties that we work with, but only if you consent.  
 
-How long we will keep your personal data  
+### How long we will keep your personal data  
 
 The Department for Education will keep your personal data in the directory for the length of time that we have research projects running that may be relevant to you for the purposes of contacting you to take part in research.  
 
-Your data protection rights  
+### Your data protection rights  
 
 More information about how the DfE handles personal information is published here:[ https://www.gov.uk/government/organisations/department-for-education/about/personal-information-charter](https://www.gov.uk/government/organisations/department-for-education/about/personal-information-charter)  
 
@@ -72,16 +72,16 @@ Further information about your data protection rights appears on the Information
 
    
 
-Withdrawal of consent and the right to lodge a complaint  
+### Withdrawal of consent and the right to lodge a complaint  
 
 Where we are processing your personal data with your consent, you have the right to withdraw that consent. If you change your mind you can email us on [schools.USER-RESEARCH@education.gov.uk](mailto:schools.USER-RESEARCH@education.gov.uk) to have yourself removed from our directory, or you are unhappy with our use of your personal data, please let us know by contacting https://www.gov.uk/contact-dfe  and state the name of this project.  
 
 Alternatively, you have the right to raise any concerns with the Information Commissioner’s Office (ICO) via their website at https://ico.org.uk/concerns/   
 
-Last updated  
+### Last updated  
 
 We may need to update this privacy notice periodically, so we recommend that you revisit this information from time to time. This version was last updated on 04/12/2023  
 
-Contact Info:  
+### Contact Info:  
 
 If you have any questions about how your personal information will be used, please contact us at https://www.gov.uk/contact-dfe  or email  [schools.USER-RESEARCH@education.gov.uk](mailto:schools.USER-RESEARCH@education.gov.uk)
