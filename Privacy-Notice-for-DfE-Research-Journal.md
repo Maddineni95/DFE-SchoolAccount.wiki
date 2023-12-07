@@ -1,3 +1,5 @@
+# Privacy Notice for DfE Research Journal
+
 ## Who we are  
 
 This work is being carried out by user researchers at the Department for Education (DfE). We will be conducting research with people working in schools and trusts to understand more about roles and responsibilities of Schools business professionals, schools leaders and other staff members. As well as learning about their experiences of finding, accessing and using DfE information, guidance and services.  
